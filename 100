@@ -1,0 +1,40 @@
+[01;34m.[0m
+├── 100
+├── Dockerfile
+├── go.mod
+├── go.sum
+├── main.go
+├── [01;34mpkg[0m
+│   ├── [01;34mapi[0m
+│   │   ├── api.go
+│   │   └── tasks.go
+│   ├── [01;34mdb[0m
+│   │   ├── db.go
+│   │   └── task.go
+│   ├── [01;34mserver[0m
+│   │   └── server.go
+│   └── [01;34mutils[0m
+│       └── nextdate.go
+├── README.md
+├── scheduler.db
+├── [01;34mtests[0m
+│   ├── addtask_4_test.go
+│   ├── app_1_test.go
+│   ├── db_2_test.go
+│   ├── nextdate_3_test.go
+│   ├── settings.go
+│   ├── task_6_test.go
+│   ├── task_7_test.go
+│   └── tasks_5_test.go
+└── [01;34mweb[0m
+    ├── [01;34mcss[0m
+    │   ├── style.css
+    │   └── theme.css
+    ├── favicon.ico
+    ├── index.html
+    ├── [01;34mjs[0m
+    │   ├── axios.min.js
+    │   └── scripts.min.js
+    └── login.html
+
+10 directories, 28 files
